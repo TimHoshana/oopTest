@@ -37,7 +37,7 @@ void Ship::lcdPrint(const uint16_t year, LiquidCrystal lcd){
   lcd.setCursor(11, 0);
   lcd.print(year - _age);
   lcd.setCursor(0, 1);
-  lcd.print(F("Purpose:"));
+  lcd.print(F("Purpose "));
   lcd.setCursor(8, 1);
   if(!_type)
     lcd.println(F("cargo   "));

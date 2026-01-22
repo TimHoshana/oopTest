@@ -8,7 +8,7 @@
 
 // with the arduino pin number it is connected to
 
-enum purpose : uint8_t {cargo, military};
+enum purpose : uint8_t {cargo, military, yact};
 // Тип корабля
 
 class Ship{
