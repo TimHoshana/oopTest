@@ -74,7 +74,9 @@ void setup() {
   vostok.print(Year);
   Serial.println();
   buykan->pint(Year);
-  ships[2] = *buykan;
+  ships[1] = *buykan;
+  delete buykan;
+
 
   // put your setup code here, to run once:
 
