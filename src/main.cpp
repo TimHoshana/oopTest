@@ -22,7 +22,8 @@ Ship ships[] = {
   Ship("Titanic", 15, cargo),
   Ship("Admiral", 35, military),
   Ship("Queen Mary", 18, military),
-  Ship("Mary", 18, military)
+  Ship("Mary", 18, military),
+  Ship("Black Pearl", 25, cargo)
 };
 
 
