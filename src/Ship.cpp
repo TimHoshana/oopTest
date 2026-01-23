@@ -33,7 +33,7 @@ void  Ship::print(const uint16_t year){
 }
 void Ship::lcdPrint(const uint16_t year, LiquidCrystal lcd){
   lcd.setCursor(0, 0);
-  lcd.print(_name);
+  lcd.print(sizeof(_name) / sizeof(_name[0]));
   lcd.setCursor(12, 0);
   lcd.print(year - _age);
   lcd.setCursor(0, 1);

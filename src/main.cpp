@@ -19,10 +19,10 @@ const uint16_t Year= 2026;
 
 
 Ship ships[] = {
-  Ship("Titanic", 15, cargo),
-  Ship("Admiral", 35, military),
-  Ship("Queen Mary", 18, military),
-  Ship("Mary", 18, military),
+  Ship("Titanic    ", 15, cargo),
+  Ship("Admiral    ", 35, military),
+  Ship("Queen Mary ", 18, military),
+  Ship("Mary       ", 18, military),
   Ship("Black Pearl", 25, cargo)
 };
 
@@ -86,5 +86,5 @@ void setup() {
 void loop() {
   // put your main code here, to run repeatedly:
   changeScreen(checkButton(digitalRead(button)), ships);
-  
+
 }
