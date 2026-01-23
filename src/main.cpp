@@ -77,7 +77,6 @@ void setup() {
   ships[1] = *buykan;
   delete buykan;
 
-
   // put your setup code here, to run once:
 
 
