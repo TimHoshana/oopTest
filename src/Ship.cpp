@@ -35,7 +35,7 @@ void Ship::lcdPrint(const uint16_t year, LiquidCrystal lcd){
   lcd.setCursor(0, 0);
   lcd.print(_name);
   for(uint8_t i; i < 12 - nameSize(); i++){
-    lcd.setCursor(nameSize()+i, 0);
+    lcd.setCursor(nameSize()+i-1, 0);
     lcd.print(" ");
   }
   lcd.setCursor(12, 0);
