@@ -12,14 +12,17 @@ enum purpose : uint8_t {cargo, military, yact};
 // Тип корабля
 
 class Ship{
-public:
+private: 
   char _name[30];
   uint16_t _age;
   purpose _type;
+  uint8_t nameSize();
+public:
   Ship(const __FlashStringHelper *name, uint16_t age, purpose type);
   Ship(const char *name, uint16_t age, purpose type);
   void print(const uint16_t year);
   void lcdPrint(const uint16_t year, LiquidCrystal lcd);
+  
 
   void change(uint8_t age, purpose type){
     _age = age;
