@@ -76,10 +76,6 @@ void setup() {
   buykan->pint(Year);
   ships[1] = *buykan;
   delete buykan;
-
-  // put your setup code here, to run once:
-
-
 }
 
 void loop() {
