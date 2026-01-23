@@ -21,7 +21,7 @@ Ship::Ship(const __FlashStringHelper *name, uint16_t age, purpose type){
   _type = type;
 }
 void  Ship::print(const uint16_t year){
-  Serial.print(_name);
+  Serial.print(sizeof(_name));
   Serial.print(F(" it was build in "));
   Serial.print(year - _age);
   Serial.print(F(", purpose: "))  ;
@@ -34,7 +34,7 @@ void  Ship::print(const uint16_t year){
 void Ship::lcdPrint(const uint16_t year, LiquidCrystal lcd){
   lcd.setCursor(0, 0);
   lcd.print(_name);
-  lcd.setCursor(11, 0);
+  lcd.setCursor(12, 0);
   lcd.print(year - _age);
   lcd.setCursor(0, 1);
   lcd.print(F("Purpose "));
