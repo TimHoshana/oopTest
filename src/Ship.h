@@ -9,6 +9,8 @@
 // with the arduino pin number it is connected to
 
 enum purpose : uint8_t {cargo, military, yact};
+static uint8_t test = 2;
+enum testDat : uint8_t {left = 6, right = 12};
 // Тип корабля
 
 class Ship{

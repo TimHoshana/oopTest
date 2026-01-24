@@ -3,6 +3,7 @@
 #include <LiquidCrystal.h>
 #include "Ship.h"
 #include "Yact.h"
+#include "Ultrasonic.h"
 
 // initialize the library by associating any needed LCD interface pin
 
@@ -14,6 +15,8 @@ const uint8_t button = 10;
 #include<avr/pgmspace.h>
 
 const uint16_t Year= 2026;
+
+Ultrasonic ultrasonic(8, 9); // (Trig PIN, Echo PIN)
 
 
 
@@ -48,7 +51,7 @@ void changeScreen(bool batPos, const Ship Ships[]){
   static uint8_t pos = 0;
   
   if(batPos){
-    Ships[pos].lcdPrint( Year, lcd);
+    Ships[pos].lcdPrint(Year, lcd);
     if((pos++) == uint8_t(sizeof(ships) / sizeof(ships[0]))-1){
       pos = 0;
     }
@@ -64,10 +67,14 @@ Ship vostok("Vostok", 20, cargo);
 
 void setup() {
   Yact *buykan = new Yact("Buykan", 10, cargo, "square");
-
   Serial.begin(9600);
   lcd.begin(16, 2);
+  Serial.println(left);
+  Serial.println(right);
   pinMode(7, INPUT);
+  ultrasonic.setup();
+  
+
 
   
   maskva.print(Year);
@@ -82,5 +89,6 @@ void setup() {
 void loop() {
   // put your main code here, to run repeatedly:
   changeScreen(checkButton(digitalRead(button)), ships);
+  Serial.println(ultrasonic.distance());
 
 }
