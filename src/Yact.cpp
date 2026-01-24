@@ -19,7 +19,7 @@ void Yact::pint(const uint16_t year) {
 void Yact::lcdPrint(const uint16_t year, LiquidCrystal lcd) {
   Ship::lcdPrint(year, lcd);
   lcd.setCursor(0, 1);
-  lcd.print(F("Macht:"));
+  lcd.print(F("Macht: "));
   lcd.setCursor(7, 1);
   lcd.print(_machtType);
 }

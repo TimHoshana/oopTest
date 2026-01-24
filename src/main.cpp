@@ -63,7 +63,7 @@ Ship vostok("Vostok", 20, cargo);
 
 
 void setup() {
-  Yact *buykan = new Yact("Buykan", 10, cargo, "square sail");
+  Yact *buykan = new Yact("Buykan", 10, cargo, "square");
 
   Serial.begin(9600);
   lcd.begin(16, 2);
@@ -74,6 +74,7 @@ void setup() {
   vostok.print(Year);
   Serial.println();
   buykan->pint(Year);
+  buykan->lcdPrint(Year, lcd);
   ships[1] = *buykan;
   delete buykan;
 }
